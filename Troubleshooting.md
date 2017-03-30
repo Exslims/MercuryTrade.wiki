@@ -14,8 +14,11 @@
 **Fix**: Please make sure you've selected the correct Path of Exile folder. 
 
 Should look like this
+
 *C:\Program files (x86)\Grinding Gear Games\Path of Exile*
+
 or
+
 *E:\SteamLibrary\steamapps\common\Path of Exile\*
 
 >>>> NOT LIKE THIS: <<<<
