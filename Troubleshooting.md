@@ -1,16 +1,19 @@
 ----------------------------------------------------------------------------
 
 **Problem**: *I need to hard reset the application.*
+
 **Fix**: Go to %userprofile%/appdata/local and delete MercuryTrade folder.
 
 ----------------------------------------------------------------------------
 
 **Problem**: *My buttons (invite/trade/kick) don't work.*
+
 **Fix**: Don't run PoE as admin. If that didn't help use alternative launcher (run it as admin!). Keep in mind Steam by default runs PoE as admin, so you'll most likely need the alternative launcher to compensate.
 
 ----------------------------------------------------------------------------
 
 **Problem**: *Notifications don't pop-up when receiving a trade messages.*
+
 **Fix**: Please make sure you've selected the correct Path of Exile folder. 
 
 Should look like this
@@ -29,11 +32,13 @@ If in doubt, right click your PoE shortcut -> Properties. Under "Target" you'll 
 ----------------------------------------------------------------------------
 
 **Problem**: *My Mercury used to work/launch but now it doesn't.*
+
 **Fix**: Delete history.json in %userprofile%/AppData/Local/MercuryTrade. If that didn't help, erase the entire folder and try again. Doing so will hard reset the app.
 
 ----------------------------------------------------------------------------
 
 **Problem**: Path of Exile constantly loses focus / Windows taskbar springs on top of the game while Mercury is running.
+
 **Fix**: Disable Windows wallpaper slideshow.
 
 ----------------------------------------------------------------------------
