@@ -8,7 +8,7 @@
 
 **Problem**: *My Notification panel is too small!*
 
-**Fix**: First off you can widen it just by dragging its right edge. You also can scale it bigger clicking on a related taskbar button - Scalability.
+**Fix**: First off you can widen it just by dragging its right edge. You can also scale it bigger by clicking on a related taskbar button - Scalability.
 
 ----------------------------------------------------------------------------
 
