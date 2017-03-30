@@ -6,6 +6,12 @@
 
 ----------------------------------------------------------------------------
 
+**Problem**: *My Notification panel is too small!*
+
+**Fix**: First off you can widen it just by dragging its right edge. You also can scale it bigger clicking on a related taskbar button - Scalability.
+
+----------------------------------------------------------------------------
+
 **Problem**: *My buttons (invite/trade/kick) don't work.*
 
 **Fix**: Don't run PoE as admin. If that didn't help use alternative launcher (run it as admin!). Keep in mind Steam by default runs PoE as admin, so you'll most likely need the alternative launcher to compensate.
