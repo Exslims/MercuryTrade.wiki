@@ -30,7 +30,8 @@ or
 
 *E:\SteamLibrary\steamapps\common\Path of Exile\*
 
->>>> NOT LIKE THIS: <<<<
+NOT LIKE THIS:
+
 *C:\Users\Roland\Documents\My Games\Path of Exile*
 
 If in doubt, right click your PoE shortcut -> Properties. Under "Target" you'll see where it's located - select this folder in MecruryTrade!
