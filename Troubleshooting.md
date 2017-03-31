@@ -22,6 +22,8 @@
 
 **Fix**: Please make sure you've selected the correct Path of Exile folder. 
 
+If in doubt, open Task Manager (ctrl + shift + esc) and check the path here!
+
 Should look like this
 
 *C:\Program files (x86)\Grinding Gear Games\Path of Exile*
@@ -33,8 +35,6 @@ or
 NOT LIKE THIS:
 
 *C:\Users\Roland\Documents\My Games\Path of Exile*
-
-If in doubt, right click your PoE shortcut -> Properties. Under "Target" you'll see where it's located - select this folder in MecruryTrade!
 
 ----------------------------------------------------------------------------
 
