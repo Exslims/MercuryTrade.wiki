@@ -1,5 +1,11 @@
 ----------------------------------------------------------------------------
 
+**Problem**: *Mercury Trade disapears after alt-tabbing*
+
+**Fix**: Use alternative launcher with .exe(run .exe as admin).
+
+----------------------------------------------------------------------------
+
 **Problem**: *I need to hard reset the application.*
 
 **Fix**: Go to %userprofile%/appdata/local and delete MercuryTrade folder.
