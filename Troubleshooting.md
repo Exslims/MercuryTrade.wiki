@@ -1,6 +1,7 @@
 ----------------------------------------------------------------------------
 
 **Problem**: Mercury don't want to run and creates many of crash report files.
+
 **Fix**: Switch-off RivaTune app(изменено)
 
 ----------------------------------------------------------------------------
