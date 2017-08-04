@@ -1,5 +1,10 @@
 ----------------------------------------------------------------------------
 
+**Problem**: Mercury don't want to run and creates many of crash report files.
+**Fix**: Switch-off RivaTune app(изменено)
+
+----------------------------------------------------------------------------
+
 **Problem**: *Mercury Trade disapears after alt-tabbing*
 
 **Fix**: Use alternative launcher with .exe(run .exe as admin).
