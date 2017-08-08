@@ -34,19 +34,7 @@
 
 **Fix**: Please make sure you've selected the correct Path of Exile folder. 
 
-If in doubt, open Task Manager (ctrl + shift + esc) and check the path here!
-
-Should look like this
-
-*C:\Program files (x86)\Grinding Gear Games\Path of Exile*
-
-or
-
-*E:\SteamLibrary\steamapps\common\Path of Exile\*
-
-NOT LIKE THIS:
-
-*C:\Users\Roland\Documents\My Games\Path of Exile*
+if you delete MercuryTrade folder from %userprofile%/appdata/local, run poe client  + run mercury, game path will be found automatically
 
 ----------------------------------------------------------------------------
 
