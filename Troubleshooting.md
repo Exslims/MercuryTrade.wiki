@@ -1,5 +1,10 @@
 ----------------------------------------------------------------------------
 
+**Problem**: Buttons don't work (if you use poe trade macro)
+**Fix**:  Uncheck "Put tooltip results on clipboard" in the iteminfo tab in poe trade macro.
+
+----------------------------------------------------------------------------
+
 **Problem**: Mercury don't want to run and creates many of crash report files.
 
 **Fix**: Switch-off RivaTune app
